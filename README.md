@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Phạm Thị Hồng Ngọc
+- Mã học viên: 2A202603602
+- Lớp: H201
+- Sản phẩm AI: Trợ lý AI gợi ý chấm điểm theo rubric và viết phản hồi chi tiết cho bài viết tiếng Anh (IELTS/THPT), giúp giáo viên trung tâm ngoại ngữ chấm bài nhanh hơn và học viên nhận phản hồi kịp thời.
 
 | Nhiệm vụ | File |
 |---|---|
